@@ -106,3 +106,14 @@ The purpose of StudyFlow is to provide university students with a simple and acc
 ## Author
 
 Developed as part of the TNC Group / Software Persona Web Development Project.
+## Live Demo
+
+[Open StudyFlow](https://studyflow-3mnt.netlify.app)
+
+## Screenshots
+
+![StudyFlow Dashboard](screenshots/studyflow-desktop.png)
+
+## Source Code
+
+https://github.com/nke12522/studyflow
